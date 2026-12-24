@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Ulhaq Virtual (ulhaqvr) Icon">
+  <title>ulhaqvr</title>
+  <rect width="512" height="512" fill="#0B1114"/>
+
+  <!-- Outer U/V Virtual Body Cradle (Emerald #10B981) -->
+  <polygon
+    fill="#10B981"
+    points="102,156 129,180 129,272 256,372 383,272 383,180 410,156 410,288 256,410 102,288"
+  />
+
+  <!-- Inner U/V Facet (Deep Teal #0F766E) -->
+  <polygon
+    fill="#0F766E"
+    points="129,180 156,204 156,256 256,334 356,256 356,204 383,180 383,272 256,372 129,272"
+  />
+
+  <!-- Hierarchy 1 Guiding Emblem: 8-Pointed Rub el Hizb Star (Champagne Gold #E5C158) -->
+  <g fill="#E5C158">
+    <rect x="194" y="128" width="124" height="124"/>
+    <rect x="194" y="128" width="124" height="124" transform="rotate(45 256 190)"/>
+  </g>
+</svg>
